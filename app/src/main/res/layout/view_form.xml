@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent"><LinearLayout android:orientation="vertical" android:padding="18dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:text="Novo planejamento" android:textStyle="bold" android:textSize="26sp" android:textColor="@color/ink" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<EditText android:id="@+id/titleInput" android:hint="Atividade *" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<EditText android:id="@+id/areaInput" android:hint="Área *" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<EditText android:id="@+id/ownerInput" android:hint="Responsável *" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<Spinner android:id="@+id/priorityInput" android:layout_width="match_parent" android:layout_height="54dp"/>
+<EditText android:id="@+id/startInput" android:hint="Data de início (AAAA-MM-DD)" android:inputType="date" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<EditText android:id="@+id/dueInput" android:hint="Prazo * (AAAA-MM-DD)" android:inputType="date" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<Spinner android:id="@+id/statusInput" android:layout_width="match_parent" android:layout_height="54dp"/>
+<EditText android:id="@+id/budgetInput" android:hint="Orçamento (R$)" android:inputType="numberDecimal" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<EditText android:id="@+id/objectiveInput" android:hint="Objetivo / resultado esperado" android:minLines="3" android:gravity="top" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<EditText android:id="@+id/notesInput" android:hint="Observações" android:minLines="3" android:gravity="top" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<Button android:id="@+id/saveButton" android:text="Salvar planejamento" android:textAllCaps="false" android:layout_marginTop="14dp" android:layout_width="match_parent" android:layout_height="54dp"/>
+</LinearLayout></ScrollView>
